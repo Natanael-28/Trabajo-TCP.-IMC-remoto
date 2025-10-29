@@ -15,7 +15,10 @@ Archivos:
 
 Ejecución:
 1. En el servidor:
-   python3 server.py --host 0.0.0.0 --port 5000
+   python3 server.py --host  127.0.0.1 --port 5000
 
 2. En el cliente:
-   python3 client.py --server <IP_DEL_SERVIDOR> --port 5000
+   python3 client.py --server < 127.0.0.1> --port 5000
+
+Esto hace que el cliente y el servidor se comuniquen por localhost (la misma máquina).
+Funciona perfecto para pruebas locales.
